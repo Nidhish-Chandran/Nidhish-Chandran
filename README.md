@@ -1,86 +1,80 @@
-<!-- Header Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFCC00,100:FF9900&height=200&section=header&text=Nidhish%20Chandran&fontSize=48&fontColor=1a1b27&fontAlignY=38&desc=Developer%20%7C%20Anime%20Fan%20%7C%20Code%20Trainer%20%E2%9A%A1&descAlignY=60&descSize=18" width="100%" />
-</div>
+<h1 align="center">Hi, I'm Nidhish Chandran 👋</h1>
 
-<!-- Animated Typing Intro -->
 <p align="center">
-  <a href="https://github.com/Nidhish-Chandran">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFCC00&center=true&vCenter=true&width=650&lines=Pika+Pika!+Welcome+to+my+GitHub+%E2%9A%A1;I'm+Nidhish+Chandran;Building+projects+%26+leveling+up+every+day;Gotta+commit+'em+all!" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- Profile Views & Pikachu Sprite -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="75" alt="Pikachu" />
+  <b>MCA Student · Web Developer · DSA Learner</b><br>
+  Building clean, modern, user-friendly applications. Learning every day.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nidhish-Chandran&label=Trainer+Visits&color=FFCC00&style=for-the-badge" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/nidhish-chandran"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:nidhishchandran24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Nidhish-Chandran"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
 
-### ⚡ Trainer Card (About Me)
+## 👨‍💻 About Me
 
-<img align="right" width="160" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pikachu Artwork" />
+I'm an MCA student who enjoys turning ideas into practical, working applications. I like learning new technologies, sharpening my fundamentals, and building projects that solve real problems, from booking platforms to cybersecurity tools.
 
-- 🔭 **Currently working on:** `[Add your current project here]`
-- 🌱 **Currently learning:** `[Add a tech stack or skill you're learning]`
-- 💡 **Interests:** Coding, Anime, Tech, and Building Cool Stuff
-- 📫 **How to reach me:** `[your.email@example.com]`
-- ⚡ **Fun fact:** Powered by coffee, anime openings, and Thunderbolt!
+## 🚀 What I'm Working On
 
-<br/>
+- 🧠 Practising **Data Structures & Algorithms**
+- 🌐 Building **full-stack web projects** with HTML, CSS, JavaScript, PHP and SQL
+- ☕ Growing my **Java** skills through hands-on projects
+- 🔐 Exploring **Python** for backend and security-focused applications
+- 📚 Strengthening core programming fundamentals
 
----
+## 📂 Featured Projects
 
-### 🛠️ Moveset (Tech Stack)
+| Project | Description | Tech |
+|---|---|---|
+| [**SkillNest**](https://github.com/Nidhish-Chandran/SkillNest) | Final-year team project (team of 4): a LinkedIn-style professional networking platform where users create profiles, connect, share updates and explore opportunities. | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) |
+| [**CA**](https://github.com/Nidhish-Chandran/CA) | Modular cybersecurity application that detects malicious files and URLs using hashing, real-time monitoring and the VirusTotal API. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white) |
+| [**TurfKick**](https://github.com/Nidhish-Chandran/turfkick_turfbookingplatform) | Smart turf booking platform to find, book and manage turf slots quickly. | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) |
 
-> *Swap out or add badges below to match your actual languages and tools!*
+## 🧑‍💻 Tech Stack
+
+**Languages**
+
+![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white)
+
+**Web**
+
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![RStudio](https://img.shields.io/badge/-RStudio-75AADB?logo=rstudioide&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)
+![MS Office](https://img.shields.io/badge/-MS%20Office-D83B01?logo=microsoftoffice&logoColor=white)
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=FFCC00" />
-  <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=FFCC00" />
-  <img src="https://img.shields.io/badge/HTML5-1a1b27?style=for-the-badge&logo=html5&logoColor=FFCC00" />
-  <img src="https://img.shields.io/badge/CSS3-1a1b27?style=for-the-badge&logo=css3&logoColor=FFCC00" />
-  <img src="https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=FFCC00" />
-  <img src="https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=FFCC00" />
-  <img src="https://img.shields.io/badge/VS%20Code-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=FFCC00" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran&show_icons=true&theme=default&hide_border=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran&layout=compact&hide_border=true" alt="Top languages">
 </p>
+
+## 📫 Let's Connect
+
+- 💼 LinkedIn: [nidhish-chandran](https://www.linkedin.com/in/nidhish-chandran)
+- 📧 Email: [nidhishchandran24@gmail.com](mailto:nidhishchandran24@gmail.com)
+- 🐙 GitHub: [Nidhish-Chandran](https://github.com/Nidhish-Chandran)
+
+I'm open to collaborating on web projects and learning from other developers. Feel free to reach out!
 
 ---
 
-### 📊 Pokédex Stats (GitHub Activity)
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran&show_icons=true&title_color=FFCC00&icon_color=FFCC00&text_color=ffffff&bg_color=1a1b27&border_color=FFCC00&hide_border=false" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran&layout=compact&title_color=FFCC00&text_color=ffffff&bg_color=1a1b27&border_color=FFCC00&hide_border=false" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nidhish-Chandran&background=1a1b27&border=FFCC00&stroke=FFCC00&ring=FFCC00&fire=FF9900&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FFCC00&sideLabels=FFCC00&dates=cccccc" alt="GitHub Streak" />
-</div>
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=FFCC00" />
-  </a>
-  <a href="https://instagram.com/YOUR-INSTAGRAM" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-1a1b27?style=for-the-badge&logo=instagram&logoColor=FFCC00" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=FFCC00" />
-  </a>
-</p>
-
-<!-- Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:FFCC00&height=100&section=footer" width="100%" />
-</div>
+<p align="center">⭐ <i>Always learning. Always improving.</i></p>
