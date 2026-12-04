@@ -1,66 +1,65 @@
-# Nidhish Chandran
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nidhish Chandran</h1>
 
-**Software Engineer | [Your Specialization, e.g., Full-Stack / AI & ML / Backend Developer]**  
-📍 Kerala, India  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://your-portfolio.com)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![Resume](https://img.shields.io/badge/Resume-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](https://link-to-your-resume.pdf)
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
----
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-### About Me
 
-Results-driven developer focused on building scalable, maintainable software and solving real-world problems with clean architecture. Currently focusing on **[Core Focus Area, e.g., distributed systems / applied machine learning / modern web applications]** and open to **[Full-Time / Internship / Freelance]** opportunities.
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=nidhish-chandran&theme=github-dark&mode=dark" alt="nidhish-chandran's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=nidhish-chandran&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nidhish-chandran's GitHub Streak" width="49%" />
+</p>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=nidhish-chandran&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=nidhish-chandran&theme=github-dark&mode=dark" alt="Nidhish Chandran's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nidhish-chandran&theme=github-dark&mode=dark" alt="nidhish-chandran's Activity Graph" />
+</p>
 
-### Technical Skills
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Python, JavaScript, TypeScript, C++, SQL |
-| **Frameworks & Libraries** | React, Node.js, Next.js, FastAPI, PyTorch *(edit to match your stack)* |
-| **Databases** | PostgreSQL, MongoDB, Redis |
-| **Tools & DevOps** | Git, Docker, Linux, AWS, GitHub Actions |
 
----
 
-### Featured Projects
+## 🛠️ Languages & Tools
 
-#### 1. [Project Name One](https://github.com/Nidhish-Chandran/repo-name)
-* **Overview:** One-sentence summary of what the project does and the problem it solves.
-* **Tech Stack:** `Python` `FastAPI` `React` `PostgreSQL`
-* **Key Impact:** Mention a concrete metric (e.g., *Reduced query latency by 40%*, *Achieved 94% classification accuracy*, or *Automated X workflow*).
-* **Links:** [Live Demo](https://demo-link.com) | [Source Code](https://github.com/Nidhish-Chandran/repo-name)
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-#### 2. [Project Name Two](https://github.com/Nidhish-Chandran/repo-name)
-* **Overview:** One-sentence summary of what the project does and the problem it solves.
-* **Tech Stack:** `TypeScript` `Next.js` `Tailwind CSS` `Docker`
-* **Key Impact:** Mention a concrete metric or architectural highlight.
-* **Links:** [Live Demo](https://demo-link.com) | [Source Code](https://github.com/Nidhish-Chandran/repo-name)
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-#### 3. [Project Name Three](https://github.com/Nidhish-Chandran/repo-name)
-* **Overview:** One-sentence summary of what the project does and the problem it solves.
-* **Tech Stack:** `Python` `Scikit-learn` `OpenCV`
-* **Key Impact:** Mention a concrete metric or technical challenge solved.
-* **Links:** [Source Code](https://github.com/Nidhish-Chandran/repo-name)
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-### Experience & Education
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-* **[Role Title] — [Company / Organization Name]** *(Month Year – Present)*  
-  Brief 1-line summary of your main contribution or system you worked on.
-* **[Degree, e.g., B.Tech in Computer Science] — [University / College Name]** *(Year – Year)*  
-  Relevant coursework: Data Structures, Algorithms, Operating Systems, Machine Learning.
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
----
 
-### GitHub Activity
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<div align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran&show_icons=true&theme=transparent&title_color=2563EB&icon_color=2563EB&text_color=6B7280&border_color=E5E7EB" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran&layout=compact&theme=transparent&title_color=2563EB&text_color=6B7280&border_color=E5E7EB" alt="Top Languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=nidhish-chandran&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=nidhish-chandran&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=nidhish-chandran&theme=github-dark&mode=dark" />
+</picture>
+
+
+
+<div align="center">
+  <!---->
 </div>
+
+<p align="center"><sub>Nidhish Chandran · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
