@@ -1,123 +1,89 @@
-# Hey, I'm Nidhish Chandran 👋
+# Nidhish Chandran
 
-### MCA Student | AI/ML Enthusiast | Software Developer
+**MCA Student | Software Developer | AI/ML Enthusiast**
 
-I'm an MCA student at **TKM College of Engineering, Kollam**, interested in building practical software solutions using Machine Learning, Artificial Intelligence, and Full-Stack Development.
+I build software applications and explore how Artificial Intelligence and Machine Learning can solve real-world problems. My interests include backend development, intelligent applications, and practical software engineering.
 
-I enjoy exploring new technologies, solving problems, and turning ideas into real-world applications.
+Currently pursuing my MCA at TKM College of Engineering, Kollam.
+
+[GitHub](https://github.com/Nidhish-Chandran) · [LinkedIn](https://www.linkedin.com/in/nidhish-chandran/) · [Portfolio](https://nidhish-chandran.github.io/Portfolio/)
 
 ---
 
-## 🚀 Featured Projects
+## Technical Skills
 
-### 🐍 [VenomWatch](https://github.com/Nidhish-Chandran)
+| Category         | Technologies                          |
+| ---------------- | ------------------------------------- |
+| Programming      | Python, Java, C, PHP                  |
+| Web Development  | HTML, CSS, JavaScript                 |
+| Frameworks       | Django, Flutter                       |
+| Machine Learning | Deep Learning, CNN, Model Integration |
+| Databases        | MySQL, SQLite                         |
+| Tools            | Git, GitHub, VS Code, Postman         |
+
+## Featured Projects
+
+### 1. VenomWatch
+
 **AI-Assisted Snake Identification and Community Safety Platform**
 
-- AI-powered snake image classification.
-- Identifies snake species and venomous status.
-- Community-based snake sighting reporting.
-- Interactive mapping and location-based monitoring.
-- Built using Python, Django, Machine Learning, and SQLite.
+An AI-powered platform designed to identify snake species, determine venomous status, and support community-based snake sighting reporting.
 
-### 🎯 Plyace
-**Gamified College Placement Platform**
+- Snake image classification using a CNN-based deep learning model.
+- Species identification and venomous status prediction.
+- Community reporting for venomous snake sightings.
+- Interactive map for location-based monitoring.
+- **Tech:** Python, Django, Deep Learning, SQLite, Leaflet.
 
-- A platform focused on improving the college placement preparation experience.
-- Combines placement-related activities with gamification.
-- Designed to support student engagement and preparation.
+### 2. Plyace
 
-### 💻 DSA & Problem Solving
-- Practising Data Structures and Algorithms.
-- Improving problem-solving and logical thinking.
-- Strengthening programming fundamentals.
+**Gamified Placement Preparation Platform**
 
----
+A software project focused on making placement preparation more engaging through gamification and interactive learning experiences.
 
-## 🛠️ Tech Stack
+- Designed around student placement preparation.
+- Focuses on engagement and learning through gamified features.
+- **Tech:** Add the exact technologies used in your repository.
 
-**Programming Languages**
+### 3. HealthReport-AI
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,php" />
-</p>
+**AI-Powered Medical Report Explanation System**
 
-**Frontend Development**
+An AI-based application that helps users understand medical laboratory reports through structured explanations.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript" />
-</p>
-
-**Backend Development & Frameworks**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,flutter" />
-</p>
-
-**Database & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman" />
-</p>
-
-**Areas of Interest**
-
-- Machine Learning & Deep Learning
-- Artificial Intelligence
-- Full-Stack Development
-- REST API Development
-- Data Structures & Algorithms
+- Extracts information from uploaded medical reports.
+- Uses AI to explain medical parameters.
+- Implements a multi-agent workflow for report interpretation.
+- **Tech:** Python, Streamlit, Gemini API, PyMuPDF, Pydantic.
 
 ---
 
-## 🎓 Education
+## GitHub Statistics
 
-**Master of Computer Applications (MCA)**  
-TKM College of Engineering, Kollam  
-2025 – 2027
-
-**Bachelor of Computer Applications (BCA)**  
-College of Applied Science, Adoor  
-2022 – 2025
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran\&show_icons=true\&theme=github_dark\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
 
 ---
 
-## 🏆 Workshops & Events
+## Currently Focusing On
 
-- **DevFest TVM 2026** – Attended the developer community event at Digital University Kerala.
-  - Explored topics including Agentic AI, Google ADK, A2A, MCP, Gemini, Flutter, and Google Cloud.
-  - Engaged with emerging technologies and developer community discussions.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://streak-stats.demolab.com?user=Nidhish-Chandran&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+- Strengthening Data Structures and Algorithms.
+- Building practical Machine Learning applications.
+- Improving backend and API development skills.
+- Exploring LLMs and AI-powered software systems.
 
 ---
 
-## 🤝 Connect With Me
+## Contact
 
-<p align="left">
-  <a href="https://github.com/Nidhish-Chandran">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/nidhish-chandran/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:nidhishchandran24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+**Interested in software development, AI/ML opportunities, and collaborative projects.**
+
+- GitHub: [Nidhish-Chandran](https://github.com/Nidhish-Chandran)
+- LinkedIn: [nidhish-chandran](https://www.linkedin.com/in/nidhish-chandran/)
+- Portfolio: [View Portfolio](https://nidhish-chandran.github.io/Portfolio/)
+- Email: [Contact Me](mailto\:nidhishchandran24@gmail.com)
 
 ---
 
-<p align="center">
-  <i>Building, learning, and improving one project at a time.</i>
-</p>
+\<p align="center">
+&#x20; \<i>Building practical solutions through code, one project at a time.\</i>
+\</p>
