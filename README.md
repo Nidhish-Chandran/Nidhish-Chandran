@@ -12,78 +12,78 @@ Currently pursuing my MCA at TKM College of Engineering, Kollam.
 
 ## Technical Skills
 
-| Category         | Technologies                          |
-| ---------------- | ------------------------------------- |
-| Programming      | Python, Java, C, PHP                  |
-| Web Development  | HTML, CSS, JavaScript                 |
-| Frameworks       | Django, Flutter                       |
+| Category | Technologies |
+|---|---|
+| Programming | Python, Java, C, PHP |
+| Web Development | HTML, CSS, JavaScript |
+| Frameworks | Django, Flutter |
 | Machine Learning | Deep Learning, CNN, Model Integration |
-| Databases        | MySQL, SQLite                         |
-| Tools            | Git, GitHub, VS Code, Postman         |
+| Databases | MySQL, SQLite |
+| Tools | Git, GitHub, VS Code, Postman |
 
 ## Featured Projects
 
-### 1. VenomWatch
-
+### 🐍 VenomWatch
 **AI-Assisted Snake Identification and Community Safety Platform**
 
 An AI-powered platform designed to identify snake species, determine venomous status, and support community-based snake sighting reporting.
 
-- Snake image classification using a CNN-based deep learning model.
+- CNN-based snake image classification.
 - Species identification and venomous status prediction.
-- Community reporting for venomous snake sightings.
+- Community-based snake sighting reporting.
 - Interactive map for location-based monitoring.
-- **Tech:** Python, Django, Deep Learning, SQLite, Leaflet.
 
-### 2. Plyace
+**Technologies:** Python, Django, Deep Learning, SQLite, Leaflet.
 
+### 🎯 Plyace
 **Gamified Placement Preparation Platform**
 
-A software project focused on making placement preparation more engaging through gamification and interactive learning experiences.
+A platform focused on making college placement preparation more engaging through gamification and interactive learning experiences.
 
-- Designed around student placement preparation.
-- Focuses on engagement and learning through gamified features.
-- **Tech:** Add the exact technologies used in your repository.
-
-### 3. HealthReport-AI
-
+### 🧠 HealthReport-AI
 **AI-Powered Medical Report Explanation System**
 
 An AI-based application that helps users understand medical laboratory reports through structured explanations.
 
 - Extracts information from uploaded medical reports.
-- Uses AI to explain medical parameters.
-- Implements a multi-agent workflow for report interpretation.
-- **Tech:** Python, Streamlit, Gemini API, PyMuPDF, Pydantic.
+- AI-powered explanations of medical parameters.
+- Multi-agent workflow for report interpretation.
+
+**Technologies:** Python, Streamlit, Gemini API, PyMuPDF, Pydantic.
 
 ---
 
 ## GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran\&show_icons=true\&theme=github_dark\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Nidhish-Chandran&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
+</p>
 
 ---
 
 ## Currently Focusing On
 
-- Strengthening Data Structures and Algorithms.
-- Building practical Machine Learning applications.
-- Improving backend and API development skills.
-- Exploring LLMs and AI-powered software systems.
+- Data Structures and Algorithms.
+- Machine Learning and Deep Learning.
+- Backend and API Development.
+- LLMs and AI-powered applications.
 
 ---
 
-## Contact
+## Connect With Me
 
-**Interested in software development, AI/ML opportunities, and collaborative projects.**
-
-- GitHub: [Nidhish-Chandran](https://github.com/Nidhish-Chandran)
-- LinkedIn: [nidhish-chandran](https://www.linkedin.com/in/nidhish-chandran/)
-- Portfolio: [View Portfolio](https://nidhish-chandran.github.io/Portfolio/)
-- Email: [Contact Me](mailto\:nidhishchandran24@gmail.com)
+- **GitHub:** [Nidhish-Chandran](https://github.com/Nidhish-Chandran)
+- **LinkedIn:** [nidhish-chandran](https://www.linkedin.com/in/nidhish-chandran/)
+- **Portfolio:** [Visit Portfolio](https://nidhish-chandran.github.io/Portfolio/)
+- **Email:** [nidhishchandran24@gmail.com](mailto:nidhishchandran24@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building practical solutions through code, one project at a time.\</i>
-\</p>
+<p align="center">
+  <i>Building, learning, and creating solutions through technology.</i>
+</p>
