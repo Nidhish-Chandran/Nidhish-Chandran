@@ -1,89 +1,112 @@
-# Nidhish Chandran
+# ⚡ Hey, I'm Nidhish Chandran!
 
-**MCA Student | Software Developer | AI/ML Enthusiast**
+\<h3 align="center">⚡ MCA Student | Software Developer | AI/ML Enthusiast ⚡\</h3>
 
-I build software applications and explore how Artificial Intelligence and Machine Learning can solve real-world problems. My interests include backend development, intelligent applications, and practical software engineering.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/POKÉMON-TRAINER-F7D51D?style=for-the-badge&logoColor=black](https://img.shields.io/badge/POKÉMON-TRAINER-F7D51D?style=for-the-badge\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/BUILDING-REAL_WORLD_SOLUTIONS-F7D51D?style=for-the-badge&logoColor=black](https://img.shields.io/badge/BUILDING-REAL_WORLD_SOLUTIONS-F7D51D?style=for-the-badge\&logoColor=black)" />
+\</p>
 
-Currently pursuing my MCA at TKM College of Engineering, Kollam.
-
-[GitHub](https://github.com/Nidhish-Chandran) · [LinkedIn](https://www.linkedin.com/in/nidhish-chandran/) · [Portfolio](https://nidhish-chandran.github.io/Portfolio/)
+\<p align="center">
+&#x20; \<b>Turning ideas into applications, one commit at a time!\</b>
+\</p>
 
 ---
 
-## Technical Skills
+## ⚡ About Me
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, Java, C, PHP |
-| Web Development | HTML, CSS, JavaScript |
-| Frameworks | Django, Flutter |
-| Machine Learning | Deep Learning, CNN, Model Integration |
-| Databases | MySQL, SQLite |
-| Tools | Git, GitHub, VS Code, Postman |
+I'm an MCA student at **TKM College of Engineering, Kollam**, passionate about software development and Artificial Intelligence.
 
-## Featured Projects
+- 💻 Interested in building practical software applications.
+- 🤖 Exploring Machine Learning, Deep Learning and LLMs.
+- 🌐 Developing web applications and backend systems.
+- 🧩 Continuously improving my Data Structures and Algorithms skills.
+- 🚀 Always learning and experimenting with new technologies.
+
+---
+
+## ⚡ Featured Projects
 
 ### 🐍 VenomWatch
-**AI-Assisted Snake Identification and Community Safety Platform**
 
-An AI-powered platform designed to identify snake species, determine venomous status, and support community-based snake sighting reporting.
+**AI-Assisted Snake Identification & Community Safety Platform**
+
+A platform combining Deep Learning and web technologies to support snake identification and community safety.
 
 - CNN-based snake image classification.
-- Species identification and venomous status prediction.
-- Community-based snake sighting reporting.
-- Interactive map for location-based monitoring.
+- Species and venomous status prediction.
+- Community sighting reports.
+- Interactive location-based monitoring.
 
-**Technologies:** Python, Django, Deep Learning, SQLite, Leaflet.
+`Python` `Django` `Deep Learning` `SQLite` `Leaflet`
 
 ### 🎯 Plyace
+
 **Gamified Placement Preparation Platform**
 
-A platform focused on making college placement preparation more engaging through gamification and interactive learning experiences.
+A platform designed to make placement preparation more engaging through gamification and interactive learning.
 
 ### 🧠 HealthReport-AI
+
 **AI-Powered Medical Report Explanation System**
 
-An AI-based application that helps users understand medical laboratory reports through structured explanations.
+An AI-powered application that explains medical laboratory reports using a multi-agent workflow.
 
-- Extracts information from uploaded medical reports.
-- AI-powered explanations of medical parameters.
-- Multi-agent workflow for report interpretation.
+- Medical report extraction.
+- AI-generated explanations of laboratory parameters.
+- Structured report interpretation.
 
-**Technologies:** Python, Streamlit, Gemini API, PyMuPDF, Pydantic.
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nidhish-Chandran&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Nidhish-Chandran&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nidhish-Chandran&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-</p>
+`Python` `Streamlit` `Gemini API` `PyMuPDF` `Pydantic`
 
 ---
 
-## Currently Focusing On
+## ⚡ Tech Arsenal
 
-- Data Structures and Algorithms.
-- Machine Learning and Deep Learning.
-- Backend and API Development.
-- LLMs and AI-powered applications.
+**Languages**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,c,php](https://skillicons.dev/icons?i=python,java,c,php)" /> \</p>
+
+**Development**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,javascript,django,flutter](https://skillicons.dev/icons?i=html,css,javascript,django,flutter)" /> \</p>
+
+**Databases & Tools**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman](https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman)" />
+\</p>
+
+**Areas of Interest**
+
+`Machine Learning` · `Deep Learning` · `LLMs` · `Backend Development` · `REST APIs`
 
 ---
 
-## Connect With Me
+## ⚡ GitHub Streak
 
-- **GitHub:** [Nidhish-Chandran](https://github.com/Nidhish-Chandran)
-- **LinkedIn:** [nidhish-chandran](https://www.linkedin.com/in/nidhish-chandran/)
-- **Portfolio:** [Visit Portfolio](https://nidhish-chandran.github.io/Portfolio/)
-- **Email:** [nidhishchandran24@gmail.com](mailto:nidhishchandran24@gmail.com)
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Nidhish-Chandran&background=0D1117&ring=F7D51D&fire=F7D51D&currStreakLabel=F7D51D&sideLabels=F7D51D&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&hide_border=true](https://streak-stats.demolab.com?user=Nidhish-Chandran\&background=0D1117\&ring=F7D51D\&fire=F7D51D\&currStreakLabel=F7D51D\&sideLabels=F7D51D\&dates=AAAAAA\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ---
 
-<p align="center">
-  <i>Building, learning, and creating solutions through technology.</i>
-</p>
+## ⚡ Let's Connect!
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/Nidhish-Chandran](https://github.com/Nidhish-Chandran)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-F7D51D?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-F7D51D?style=for-the-badge\&logo=github\&logoColor=black)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/nidhish-chandran/](https://www.linkedin.com/in/nidhish-chandran/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-F7D51D?style=for-the-badge&logo=linkedin&logoColor=black](https://img.shields.io/badge/LinkedIn-F7D51D?style=for-the-badge\&logo=linkedin\&logoColor=black)" />
+&#x20; \</a>
+&#x20; \<a href="[https://nidhish-chandran.github.io/Portfolio/](https://nidhish-chandran.github.io/Portfolio/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-F7D51D?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/Portfolio-F7D51D?style=for-the-badge\&logo=googlechrome\&logoColor=black)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:nidhishchandran24\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-F7D51D?style=for-the-badge&logo=gmail&logoColor=black](https://img.shields.io/badge/Email-F7D51D?style=for-the-badge\&logo=gmail\&logoColor=black)" />
+&#x20; \</a>
+\</p>
+
+\<h3 align="center">⚡ "Gotta Code 'Em All!" ⚡\</h3>
+
+\<p align="center">
+&#x20; \<i>Keep learning. Keep building. Keep evolving.\</i>
+\</p>
