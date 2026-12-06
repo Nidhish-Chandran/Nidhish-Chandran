@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="236" viewBox="0 0 1100 236" role="img" aria-label="Engineering Trajectory and Learning Roadmap">
+  <defs>
+    <linearGradient id="rmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1098" height="234" rx="10" fill="url(#rmBg)" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Top Header -->
+  <text x="28" y="34" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">
+    TRAJECTORY // CURRENTLY EXPLORING
+  </text>
+  <text x="1072" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    EVOLVING ENGINEERING ROADMAP
+  </text>
+  <line x1="28" y1="48" x2="1072" y2="48" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Pipeline Spine -->
+  <line x1="124" y1="138" x2="976" y2="138" stroke="url(#pipeGrad)" stroke-width="2" stroke-opacity="0.45" />
+
+  <!-- Node 01: Deep Learning -->
+  <rect x="28" y="68" width="192" height="142" rx="8" fill="#09101E" stroke="#1E293B" stroke-width="1" />
+  <rect x="28" y="68" width="192" height="3" rx="1.5" fill="#06B6D4" />
+  <text x="42" y="92" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">TRACK 01</text>
+  <text x="42" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Deep Learning</text>
+  <text x="42" y="140" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">ANN, CNN &amp; RNN/LSTM</text>
+  <text x="42" y="158" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">architectures in PyTorch</text>
+  <text x="42" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">&amp; TensorFlow / Keras</text>
+  <text x="42" y="197" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">FOUNDATION</text>
+
+  <!-- Connector 1-2 -->
+  <circle cx="230.5" cy="138" r="4" fill="#0B1120" stroke="#22D3EE" stroke-width="1.5" />
+
+  <!-- Node 02: Computer Vision -->
+  <rect x="241" y="68" width="192" height="142" rx="8" fill="#09101E" stroke="#1E293B" stroke-width="1" />
+  <rect x="241" y="68" width="192" height="3" rx="1.5" fill="#0891B2" />
+  <text x="255" y="92" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">TRACK 02</text>
+  <text x="255" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Computer Vision</text>
+  <text x="255" y="140" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Transfer learning with</text>
+  <text x="255" y="158" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">ResNet18 &amp; EfficientNet,</text>
+  <text x="255" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">OpenCV &amp; confidence gating</text>
+  <text x="255" y="197" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">PERCEPTION</text>
+
+  <!-- Connector 2-3 -->
+  <circle cx="443.5" cy="138" r="4" fill="#0B1120" stroke="#22D3EE" stroke-width="1.5" />
+
+  <!-- Node 03: Large Language Models -->
+  <rect x="454" y="68" width="192" height="142" rx="8" fill="#09101E" stroke="#0E7490" stroke-width="1" />
+  <rect x="454" y="68" width="192" height="3" rx="1.5" fill="#22D3EE" />
+  <text x="468" y="92" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">TRACK 03</text>
+  <text x="468" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Large Language Models</text>
+  <text x="468" y="140" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Structured extraction,</text>
+  <text x="468" y="158" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">multi-stage agentic flows</text>
+  <text x="468" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">&amp; Pydantic validation</text>
+  <text x="468" y="197" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">REASONING</text>
+
+  <!-- Connector 3-4 -->
+  <circle cx="656.5" cy="138" r="4" fill="#0B1120" stroke="#22D3EE" stroke-width="1.5" />
+
+  <!-- Node 04: AI-Powered Apps -->
+  <rect x="667" y="68" width="192" height="142" rx="8" fill="#09101E" stroke="#1E293B" stroke-width="1" />
+  <rect x="667" y="68" width="192" height="3" rx="1.5" fill="#0D9488" />
+  <text x="681" y="92" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">TRACK 04</text>
+  <text x="681" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">AI-Powered Apps</text>
+  <text x="681" y="140" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Explainable clinical &amp;</text>
+  <text x="681" y="158" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">public-safety software</text>
+  <text x="681" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">with deterministic checks</text>
+  <text x="681" y="197" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">INTEGRATION</text>
+
+  <!-- Connector 4-5 -->
+  <circle cx="869.5" cy="138" r="4" fill="#0B1120" stroke="#2DD4BF" stroke-width="1.5" />
+
+  <!-- Node 05: Backend Engineering -->
+  <rect x="880" y="68" width="192" height="142" rx="8" fill="#09101E" stroke="#1E293B" stroke-width="1" />
+  <rect x="880" y="68" width="192" height="3" rx="1.5" fill="#14B8A6" />
+  <text x="894" y="92" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">TRACK 05</text>
+  <text x="894" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Backend Engineering</text>
+  <text x="894" y="140" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Django, Flask &amp; REST APIs,</text>
+  <text x="894" y="158" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">relational data modeling</text>
+  <text x="894" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">&amp; modular architecture</text>
+  <text x="894" y="197" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">PRODUCTION</text>
+</svg>

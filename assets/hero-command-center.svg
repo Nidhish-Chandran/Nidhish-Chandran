@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-label="Nidhish Chandran - Developer Command Center">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="85%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="12%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.45" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1098" height="318" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1100" height="320" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1100" height="320" fill="url(#grid)" />
+    <rect x="0" y="0" width="1100" height="320" fill="url(#glowCyan)" />
+    <rect x="0" y="0" width="1100" height="320" fill="url(#glowTeal)" />
+
+    <!-- Top Command Bar -->
+    <rect x="0" y="0" width="1100" height="42" fill="#060A13" fill-opacity="0.82" />
+    <line x1="0" y1="42" x2="1100" y2="42" stroke="#1E293B" stroke-width="1" />
+    <rect x="0" y="0" width="1100" height="2" fill="url(#accentGrad)" opacity="0.85" />
+
+    <!-- Terminal Dots -->
+    <circle cx="28" cy="21" r="4.5" fill="#334155" />
+    <circle cx="44" cy="21" r="4.5" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <circle cx="60" cy="21" r="4.5" fill="#06B6D4" />
+
+    <text x="80" y="25" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">
+      COMMAND_CENTER // NIDHISH_CHANDRAN.DEV
+    </text>
+
+    <!-- Status Pill -->
+    <rect x="862" y="10" width="212" height="22" rx="11" fill="#082F49" fill-opacity="0.7" stroke="#0E7490" stroke-width="1" />
+    <circle cx="878" cy="21" r="3.5" fill="#2DD4BF" />
+    <text x="890" y="25" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">
+      ACTIVE · MCA 2025–2027
+    </text>
+
+    <!-- Vertical Divider -->
+    <line x1="690" y1="62" x2="690" y2="296" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Left Column: Identity & Terminal -->
+    <text x="40" y="84" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.6">
+      // AI/ML ENGINEER &amp; SOFTWARE DEVELOPER
+    </text>
+
+    <text x="40" y="132" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700">
+      Nidhish Chandran
+    </text>
+
+    <text x="40" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+      Building intelligent applications where deep learning meets reliable backend engineering.
+    </text>
+
+    <!-- Terminal Window -->
+    <rect x="40" y="188" width="618" height="102" rx="8" fill="#050912" stroke="#1E293B" stroke-width="1" />
+    <rect x="40" y="188" width="3" height="102" rx="1.5" fill="url(#accentGrad)" />
+
+    <text x="58" y="215" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      <tspan fill="#22D3EE" font-weight="700">nidhish@tkm-mca</tspan><tspan fill="#64748B">:</tspan><tspan fill="#2DD4BF">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F1F5F9">whoami --profile</tspan>
+    </text>
+    <text x="58" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      <tspan fill="#14B8A6">&gt; </tspan><tspan fill="#94A3B8">MCA Student @ TKM College of Engineering, Kollam (2025–2027)</tspan>
+    </text>
+    <text x="58" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      <tspan fill="#14B8A6">&gt; </tspan><tspan fill="#94A3B8">Shipping Computer Vision, Agentic LLM &amp; Django/Next.js systems</tspan>
+    </text>
+
+    <!-- Right Column: Telemetry Module -->
+    <rect x="718" y="64" width="344" height="226" rx="8" fill="#080F1D" fill-opacity="0.92" stroke="#1E293B" stroke-width="1" />
+    <text x="736" y="88" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">
+      SYS.TELEMETRY
+    </text>
+    <text x="1044" y="88" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
+      KOLLAM · IN
+    </text>
+    <line x1="736" y1="100" x2="1044" y2="100" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Telemetry Rows -->
+    <text x="736" y="126" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">PROGRAM</text>
+    <text x="1044" y="126" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">MCA · TKMCE (2025–27)</text>
+    <line x1="736" y1="138" x2="1044" y2="138" stroke="#111C30" stroke-width="1" />
+
+    <text x="736" y="160" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">DOMAIN</text>
+    <text x="1044" y="160" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">AI/ML &amp; Software Dev</text>
+    <line x1="736" y1="172" x2="1044" y2="172" stroke="#111C30" stroke-width="1" />
+
+    <text x="736" y="194" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">CORE</text>
+    <text x="1044" y="194" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Python · Django · PyTorch</text>
+    <line x1="736" y1="206" x2="1044" y2="206" stroke="#111C30" stroke-width="1" />
+
+    <text x="736" y="228" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">FOCUS</text>
+    <text x="1044" y="228" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">DL · CV · LLMs · APIs</text>
+    <line x1="736" y1="240" x2="1044" y2="240" stroke="#111C30" stroke-width="1" />
+
+    <text x="736" y="264" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">STATUS</text>
+    <circle cx="916" cy="260" r="3.5" fill="#2DD4BF" />
+    <text x="1044" y="264" text-anchor="end" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Building &amp; Exploring</text>
+
+    <!-- Subtle Corner Brackets -->
+    <path d="M 14 56 L 14 48 L 22 48" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.6" />
+    <path d="M 1086 56 L 1086 48 L 1078 48" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.6" />
+    <path d="M 14 298 L 14 306 L 22 306" fill="none" stroke="#14B8A6" stroke-width="1.2" stroke-opacity="0.6" />
+    <path d="M 1086 298 L 1086 306 L 1078 306" fill="none" stroke="#14B8A6" stroke-width="1.2" stroke-opacity="0.6" />
+  </g>
+
+  <rect x="1" y="1" width="1098" height="318" rx="12" fill="none" stroke="#1E293B" stroke-width="1.2" />
+</svg>
